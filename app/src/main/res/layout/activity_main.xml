@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ZADANIE 1: Dodawanie notatki z tytułem -->
+        <EditText
+            android:id="@+id/titleInput"
+            android:hint="Tytuł notatki"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/noteInput"
+            android:hint="Treść notatki"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/saveButton"
+            android:text="Zapisz notatkę"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- ZADANIE 3: Usuwanie notatki -->
+        <EditText
+            android:id="@+id/deleteIdInput"
+            android:hint="ID notatki do usunięcia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/deleteButton"
+            android:text="Usuń notatkę"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- ZADANIE 4: Aktualizacja notatki -->
+        <EditText
+            android:id="@+id/updateIdInput"
+            android:hint="ID notatki do aktualizacji"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/updateNoteInput"
+            android:hint="Nowa treść notatki"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/updateButton"
+            android:text="Aktualizuj notatkę"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- ZADANIE 2: Dodawanie kontaktów -->
+        <EditText
+            android:id="@+id/contactNameInput"
+            android:hint="Imię kontaktu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/contactPhoneInput"
+            android:hint="Telefon kontaktu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/saveContactButton"
+            android:text="Zapisz kontakt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/notesDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>
